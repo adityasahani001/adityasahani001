@@ -33,7 +33,7 @@ class AdityaSahani:
     def __init__(self):
         self.name        = "Aditya Sahani"
         self.role        = "AI Engineer"
-        self.location    = "Greater Noida, India 🇮🇳"
+        self.location    = "Gurugram, India 🇮🇳"
         self.education   = "B.Tech CSE (AI/ML) @ IILM University | CGPA: 8.5"
         self.github      = "https://github.com/adityasahani001"
         self.linkedin    = "https://linkedin.com/in/aditya-sahani-0955b02ab"
